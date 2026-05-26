@@ -1,5 +1,5 @@
 """
-Service layer for OpenRouter API communication.
+Service layer for gemini API communication.
 
 Responsibilities:
 - Send requests to LLM
